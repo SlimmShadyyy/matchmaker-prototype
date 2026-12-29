@@ -1,6 +1,6 @@
-# TDC Matchmaker Studio
+# Matchmaker Studio
 
-An AI-assisted matchmaking dashboard built for **The Date Crew's Full Stack Intern Assessment**. A transparent, rule-based matching engine ranks candidates; an AI layer adds a bounded second opinion and drafts introduction emails; a matchmaker manages clients, notes, shortlists and sent introductions, all persisted server-side.
+An AI-assisted matchmaking dashboard. A transparent, rule-based matching engine ranks candidates; an AI layer adds a bounded second opinion and drafts introduction emails; a matchmaker manages clients, notes, shortlists and sent introductions, all persisted server-side.
 
 **Live demo:** [Vercel link](https://matchmaker-prototype-v7k3.vercel.app/) · **Repository:** [_GitHub URL_](https://github.com/SlimmShadyyy/matchmaker-prototype)
 
